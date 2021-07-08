@@ -1,0 +1,3 @@
+Welcome to the cars-shows wiki!
+ This to show type of the cars i the field in automated field .
+https//:carshows.orgs ........
